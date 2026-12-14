@@ -1,6 +1,6 @@
 {
   "version": "1.0",
   "model": "sentence-transformers/all-MiniLM-L6-v2",
-  "generated_at": "2026-12-13T11:47:45.160361+00:00",
+  "generated_at": "2026-12-14T12:34:09.093624+00:00",
   "embeddings": []
 }
